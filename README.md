@@ -6,16 +6,17 @@
 
 I build operating systems, customize Linux distributions, and work on hardware compatibility. I’m especially interested in what happens between pressing the power button and seeing the first line of text on screen.
 
-## Featured project · [Felix OS](https://github.com/benzenma123/FSOL)
+## Featured project · Project Lighthouse (Upcoming)
 
-What would it take to write an operating system in a language I designed? I built **FSOL** (Felix OS Language) to find out. The project combines a compiler written in Rust, an x86-64 assembly bootloader, and a kernel written in FSOL.
+I’m building **Project Lighthouse**, a browser-based tool for exploring slang, idioms, and double meanings across 12 languages. For example, “receipts” can mean proof of purchase or screenshots that back up a claim. Lighthouse shows both readings alongside the surrounding conversation.
 
-[Explore the compiler](https://github.com/benzenma123/FSOL/tree/main/src) · [Read the bootloader](https://github.com/benzenma123/FSOL/blob/main/bootloader.asm) · [Browse the kernel](https://github.com/benzenma123/FSOL/blob/main/mainOS.fsol)
+The prototype works offline and processes text on your device. You can compare meanings without uploading a conversation.
 
 ## Other projects
 
 | Project | Focus |
 | --- | --- |
+| [Felix OS](https://github.com/benzenma123/FSOL) | I designed FSOL and built a [Rust compiler](https://github.com/benzenma123/FSOL/tree/main/src) to write my own [x86-64 kernel](https://github.com/benzenma123/FSOL/blob/main/mainOS.fsol). |
 | [MikuOS](https://github.com/benzenma123/MikuOS) | Building a Miku-themed Arch Linux distribution with KDE Plasma, Plymouth boot splash, and Calamares installer. |
 | [Stela Continued](https://github.com/benzenma123/Stela-continued) | Continuing an experimental UEFI project that translates ARM64 code for x86-64 PCs and models Apple Silicon hardware. |
 | [ThinkBook Hackintosh](https://github.com/benzenma123/ThinkBook-14a-G4-ABA-Hackintosh) | Documenting my OpenCore setup for a Ryzen ThinkBook, including graphics acceleration, audio, and trackpad support. |
